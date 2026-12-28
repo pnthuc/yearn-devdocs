@@ -11,7 +11,7 @@ Welcome! This is the spot to be for all things related to building products on, 
 - [ethers.js](https://docs.ethers.io/v5/)
 - [Web3.js](https://web3js.readthedocs.io/en/v1.4.0/)
 - [Ganache](https://trufflesuite.com/ganache/)
-- [Foundry](https://github.com/nicolasgarcia214/damn-vulnerable-defi-foundry)
+- [Foundry](https://getfoundry.sh/)
 
 ## Yearn Vaults & Smart Contract Integrations
 
@@ -37,7 +37,7 @@ V2 and V3 vaults implement strategies differently, so it is important to get fam
 
 ### Frontend Integrations
 
-Yearn uses Kong and yDaemon as frontend data sources. Old Yearn SDKs existed, but as of 2026, only yDaemon and Kong are actively used.
+Yearn uses Kong as its primary frontend data source. Old Yearn SDKs and yDaemon are legacy/archived; refer to Kong for current Yearn data.
 
 ### Data Sources
 
@@ -45,7 +45,7 @@ Yearn uses Kong and yDaemon as frontend data sources. Old Yearn SDKs existed, bu
 
 - Learn more about kong [here](/developers/data-services/kong) and in the [README](https://github.com/yearn/kong).
 
-[**yDaemon**](https://ydaemon.yearn.fi/) is a public API for a broad range of Vault data.
+**yDaemon** (legacy/archived) was a REST API for Yearn Vault data.
 
 - Learn more about yDaemon [here](/developers/data-services/ydaemon) and in the [README](https://github.com/yearn/ydaemon)
 
@@ -56,6 +56,10 @@ Yearn aims to provide more insights into our products to our customers and partn
 **Dune Analytics**- Query contract data and generate dashboards with SQL
 
 - [Vaults Dashboard](https://dune.com/zootrop/yearn-vaults)
+
+**Additional Ethereum Analytics Tools**
+
+- For comparing third-party onchain analytics platforms, see the [Chain.Love Ethereum analytics directory](https://eth.chain.love/toolbox/analytics) (listings and availability may change).
 
 ## Research
 
